@@ -1,0 +1,13 @@
+[Wed Feb 25 12:57:07 2026] Server started on port 8080
+[Wed Feb 25 12:59:03 2026] ayush connected from 127.0.0.1
+[Wed Feb 25 13:00:30 2026] ayush: hello everyone
+[Wed Feb 25 13:00:51 2026] ayush: > /help
+[Wed Feb 25 13:00:59 2026] ayush: > /users
+[Wed Feb 25 13:01:50 2026] bob connected from 127.0.0.1
+[Wed Feb 25 13:02:02 2026] bob: hii bob
+[Wed Feb 25 13:03:25 2026] bob: sorry hi ayush
+[Wed Feb 25 13:04:08 2026] bob: hii guys
+[Wed Feb 25 13:04:19 2026] ayush: how are you bob
+[Wed Feb 25 13:06:18 2026] madhavan connected from 127.0.0.1
+[Wed Feb 25 13:06:26 2026] madhavan: hii ayush and bob
+[Wed Feb 25 13:08:03 2026] madhavan disconnected
